@@ -1,7 +1,3 @@
-# Geriausias projektas
-
-mes laimesime
-
 ## Prerequisites:
 Download  IntelliJ:\
 https://www.jetbrains.com/idea/download/
